@@ -16,7 +16,7 @@ export default function Home() {
     <>
       {/* HERO SECTION */}
       <section className="hero">
-        <div className="hero-glow" />
+        
 
         <div className="container hero-inner">
           <div className="hero-content">
@@ -44,7 +44,7 @@ export default function Home() {
             </div>
 
             <div className="hero-note">
-              <span className="note-line" />
+             
               A little from you can mean so much to a student.
             </div>
           </div>

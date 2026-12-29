@@ -182,12 +182,8 @@ a {
 }
 
 .hero:before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at 80% 45%, rgba(216,160,180,.17), transparent 36%),
-    linear-gradient(115deg, rgba(34,5,20,.2), transparent 65%);
+  content: none;
+  display: none;
 }
 
 .hero-glow {
