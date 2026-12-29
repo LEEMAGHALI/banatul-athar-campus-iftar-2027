@@ -103,10 +103,7 @@ export default function Donate() {
               Payment is completed securely on Paystack.
             </p>
 
-            <div className="notice">
-              <Info size={17} />
-              
-            </div>
+            
           </div>
 
           <div className="donate-aside">
