@@ -105,14 +105,7 @@ export default function Donate() {
 
             <div className="notice">
               <Info size={17} />
-              <p>
-                This website uses a single Paystack payment link.
-                Your selected amount and anonymous preference are
-                for your reference and may need to be entered or
-                selected again on the Paystack page. The website
-                does not automatically receive payment confirmations
-                through a simple payment link.
-              </p>
+              
             </div>
           </div>
 
